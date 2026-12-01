@@ -46,7 +46,9 @@ Here are some projects I'm interested in building and improving:
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL here.
+- 💼 LinkedIn: www.linkedin.com/in/
+jayanth-gk-1aa22b281
+
 - 🐙 GitHub: [Visit my GitHub profile](https://github.com/)
 
 ---
