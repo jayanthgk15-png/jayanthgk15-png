@@ -9,8 +9,8 @@ I'm a CSE student passionate about programming, problem-solving, and building pr
 
 - 🎓 Studying Computer Science Engineering at RNSIT, Bangalore.
 - 💻 Learning programming and software development.
-- 🌱 Currently focusing on Python, C++, and Data Structures & Algorithms.
-- 🎯 Goal: Become a skilled software developer.
+- 🌱 Currently focusing on C++, and Data Structures & Algorithms.
+- 🎯 Goal: Become a great enterpreneur.
 - 🛠️ Interested in building practical projects and learning new technologies.
 - 📚 Always curious to learn, improve, and create.
 
@@ -18,7 +18,6 @@ I'm a CSE student passionate about programming, problem-solving, and building pr
 
 **Languages**
 
-- Python
 - C++
 
 **Tools**
@@ -30,19 +29,20 @@ I'm a CSE student passionate about programming, problem-solving, and building pr
 
 Here are some projects I'm interested in building and improving:
 
-- 🚌 **College Bus Tracking System** — A concept to track college buses and reduce student waiting time.
-- 🐍 **Python Practice Programs** — Beginner-friendly programs to strengthen programming fundamentals.
+- 🚌 **EV charging station monitoring System** 
+- 🐍 **c++ Practice Programs** — Beginner-friendly programs to strengthen programming fundamentals.
 - 💡 **Problem-Solving Projects** — Small projects to improve logical thinking and coding skills.
 
 *More projects coming soon!*
 
 ## 📈 My Goals
 
-- [ ] Improve my Python and C++ skills.
+- [ ] Improve my C++ skills.
 - [ ] Learn Data Structures and Algorithms.
 - [ ] Build and publish real-world projects.
 - [ ] Contribute to open-source projects.
 - [ ] Become a professional software developer.
+- [ ] Build a big IT company empire.
 
 ## 🤝 Connect With Me
 
